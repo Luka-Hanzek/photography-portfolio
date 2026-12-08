@@ -1,0 +1,7 @@
+*
+
+!.gitignore
+
+!assets/
+!generate_assets.py
+!index.html
