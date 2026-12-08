@@ -3,5 +3,6 @@
 !.gitignore
 
 !assets/
+!assets/**
 !generate_assets.py
 !index.html
